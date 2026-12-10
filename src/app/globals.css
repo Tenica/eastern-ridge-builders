@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-navy: #142B3C;
+  --color-navy-dark: #0D1E2B;
+  --color-charcoal: #252B30;
+  --color-orange: #E58A32;
+  --color-orange-hover: #CC7623;
+  --color-surface: #F5F6F7;
+  --color-border: #E2E6EA;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-montserrat), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    color: #252B30;
+    background-color: #ffffff;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #ffffff;
+    color: #252B30;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    letter-spacing: -0.02em;
+  }
+}
+
+/* Subtle architectural blueprint grid background utility */
+.bg-architectural-grid {
+  background-image:
+    linear-gradient(to right, rgba(20, 43, 60, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(20, 43, 60, 0.04) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.bg-architectural-grid-dark {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
