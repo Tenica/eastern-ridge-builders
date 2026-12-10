@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Eastern Ridge Builders Construction Company">
+  <rect width="64" height="64" rx="13" fill="#142B3C"/>
+  <path d="M8 53V22L24 12v41H8Z" fill="#FFFFFF"/>
+  <path d="M26 53V29L46 19v34H26Z" fill="#E58A32"/>
+  <g fill="#142B3C">
+    <rect x="11.5" y="27" width="4" height="4" rx="0.6"/>
+    <rect x="18.5" y="27" width="4" height="4" rx="0.6"/>
+    <rect x="11.5" y="35" width="4" height="4" rx="0.6"/>
+    <rect x="18.5" y="35" width="4" height="4" rx="0.6"/>
+    <rect x="11.5" y="43" width="4" height="4" rx="0.6"/>
+    <rect x="18.5" y="43" width="4" height="4" rx="0.6"/>
+    <rect x="30" y="34" width="4" height="4" rx="0.6"/>
+    <rect x="37" y="34" width="4" height="4" rx="0.6"/>
+    <rect x="30" y="42" width="4" height="4" rx="0.6"/>
+    <rect x="37" y="42" width="4" height="4" rx="0.6"/>
+  </g>
+</svg>
